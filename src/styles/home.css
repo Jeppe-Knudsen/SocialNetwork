@@ -1,0 +1,27 @@
+.home-container {
+  max-width: 600px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.create-post {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  gap: 50px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+}
+
+.create-post input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  
+}
+
+
+
+

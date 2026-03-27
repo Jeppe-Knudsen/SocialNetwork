@@ -1,0 +1,30 @@
+body { 
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #353535, #302f2f); 
+  min-height: 100vh;
+  color: #333;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.btn-shiny {
+  background: linear-gradient(180deg, #3a3a3a 0%, #222222 100%);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.1s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.btn-shiny:active {
+  transform: scale(0.98);
+}
